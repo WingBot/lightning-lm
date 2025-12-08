@@ -154,6 +154,8 @@ User-facing documentation with setup, build, and usage instructions.
 
 ### 📝 Version History
 
+Note: Dates use YYYY.MM.DD format as shown in the original README.
+
 - **2025.11.27**: Added Cauchy's kernel, self-extrapolation option, Livox config
 - **2025.11.13**: Fixed FasterLIO logic, added height constraint
 
@@ -315,6 +317,8 @@ Lightning-LM 中使用的所有技术、库和依赖项的综合概述。
 - **平台**: Ubuntu 22.04+ (也支持 Docker)
 
 ### 📝 版本历史
+
+注：日期使用 YYYY.MM.DD 格式（与原 README 保持一致）
 
 - **2025.11.27**: 添加 Cauchy's kernel，自外推选项，Livox 配置
 - **2025.11.13**: 修复 FasterLIO 逻辑，添加高度约束

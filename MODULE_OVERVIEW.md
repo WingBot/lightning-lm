@@ -281,31 +281,33 @@ lightning-lm/
 ### YAML Configuration Structure
 ```yaml
 common:
-  lidar_topic: /lidar_points
-  imu_topic: /imu_data
+  lidar_topic: /lidar_points      # ROS2 topic for LiDAR input
+  imu_topic: /imu_data            # ROS2 topic for IMU input
 
 system:
-  with_loop_closing: true
-  with_ui: true
-  with_2dui: false
-  with_g2p5: true
-  map_path: new_map
+  with_loop_closing: true         # Enable loop closure detection
+  with_ui: true                   # Enable 3D Pangolin visualization
+  with_2dui: false                # Enable 2D grid map visualization
+  with_g2p5: true                 # Enable grid map generation
+  map_path: new_map               # Directory to store/load maps
 
 fasterlio:
-  lidar_type: 2  # 1=Livox, 2=Velodyne, 3=Ouster
-  point_filter_num: 4
-  time_scale: 1.0
+  lidar_type: 2                   # 1=Livox, 2=Velodyne, 3=Ouster
+  point_filter_num: 4             # Point downsampling factor (higher = fewer points)
+  time_scale: 1.0                 # Timestamp scaling factor
 
 loop_closing:
-  with_height: false
+  with_height: false              # Enable height constraint to prevent Z-drift
 
 g2p5:
-  esti_floor: true
-  grid_map_resolution: 0.05
+  esti_floor: true                # Dynamically estimate ground plane
+  grid_map_resolution: 0.05       # Grid cell size in meters (5cm)
 
 localization:
-  try_self_extrap: false
+  try_self_extrap: false          # Use self-extrapolation for localization (default: off)
 ```
+
+**Note**: See `config/default_*.yaml` files for complete examples with all parameters.
 
 ### Dataset-Specific Configs
 - **default_nclt.yaml**: NCLT dataset (Velodyne)

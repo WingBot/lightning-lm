@@ -83,7 +83,7 @@ Lightning-LM 是一个模块化的激光雷达-惯性里程计 (LIO) SLAM 系统
   - 点云预处理
   - 特征提取
   - 状态估计
-  - Cauchy's kernel 增强鲁棒性 (v2025.11.27 新增)
+  - Cauchy's kernel（柯西核）增强鲁棒性 (v2025.11.27 新增)
 
 **主要特性**:
 - 支持多种激光雷达类型 (Livox, Velodyne, Ouster)
